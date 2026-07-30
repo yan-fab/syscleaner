@@ -6,7 +6,7 @@ echo ========================================
 echo   Compilando SysCleaner para .exe ...
 echo ========================================
 echo.
-pyinstaller --onefile --name SysCleaner --console --clean app.py
+pyinstaller --onefile --collect-all pyfiglet --name SysCleaner --console --clean app.py
 echo.
 echo ========================================
 echo   Build concluido!
