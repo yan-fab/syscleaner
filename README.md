@@ -1,11 +1,12 @@
-# 🍷 SysCleaner — Aplicação TUI de Limpeza do Sistema (Windows)
+# 🍷 SysCleaner — System Cleaner & Optimizer TUI for Windows
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-955251.svg)](LICENSE)
 [![Python 3.13+](https://img.shields.io/badge/Python-3.13+-D4A574.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-7B9EB8.svg)](https://microsoft.com/windows)
 [![Theme](https://img.shields.io/badge/Theme-Marsala%20%23955251-955251.svg)]()
+[![Release](https://img.shields.io/github/v/release/yan-fab/syscleaner?color=7D9D6F)](https://github.com/yan-fab/syscleaner/releases)
 
-> **SysCleaner** é uma aplicação interativa de terminal (TUI) elegante e potente para escanear, analisar e liberar espaço em sistemas Windows. Projetada com a sofisticada **Paleta de Cores Marsala** (`#955251`), menus responsivos e compilação standalone em `.exe`.
+> **SysCleaner** is a powerful, interactive Terminal User Interface (TUI) application designed to scan, analyze, and free up disk space on Windows systems. Designed with an elegant **Marsala Color Palette** (`#955251`), keyboard-navigable menus, rich tables, and standalone `.exe` distribution.
 
 ---
 
@@ -17,84 +18,84 @@
 /____/\__, /____/\____/_/\___/\__,_/_/ /_/\___/_/     
      /____/                                           
 
-[ADM] Scanner & Limpeza de Sistema -- Windows
+[ADM] System Scanner & Cleaner -- Windows
 ------------------------------------------------------------
 ```
 
 ---
 
-## ✨ Funcionalidades
+## ✨ Key Features
 
-- 🖥️ **Dashboard do Sistema**: Visão geral completa do SSD (modelo, capacidade total, espaço usado e livre com barra de progresso visual de uso do disco) e distribuição de tamanho das pastas principais.
-- 📦 **Scanner de Aplicativos Instalados**: Lista todos os softwares do Painel de Controle ordenados por tamanho. Suporta desinstalação silenciosa de pacotes MSI com confirmações interativas de segurança.
-- 📁 **Scanner de Arquivos Grandes**: Localiza os maiores arquivos no disco (padrão > 50 MB), exibindo ranking dos 50 maiores, estatísticas por extensão de arquivo e exclusão seletiva.
-- 🧹 **Limpeza de Temporários & Caches**: Limpeza inteligente de caches do sistema (`%TEMP%`, `Windows\Temp`, `Prefetch`), navegadores (Chrome, Edge), apps (Spotify, Discord, Roblox, Steam) e gerenciadores de pacotes (`pip`, `npm`, `nuget`).
-- 🔍 **Scanner de Registro (Chaves Órfãs)**: Identifica e remove entradas do registro de programas desinstalados que deixaram rastros.
-- ❤️ **Saúde do Disco**: Monitoramento de status SMART do SSD/HDD, integridade do volume e histórico recente de erros do sistema.
+- 🖥️ **System Dashboard**: Complete SSD overview including drive model, total capacity, used and free space with a visual disk usage progress bar, plus folder size distribution across system directories.
+- 📦 **Installed Applications Scanner**: Lists all Control Panel software sorted by size. Supports silent MSI uninstallation with interactive safety confirmation prompts.
+- 📁 **Large Files Scanner**: Scans for the largest files across your system (default > 50 MB), displaying top 50 rankings, extension breakdown, and selective file deletion.
+- 🧹 **Temp & Cache Cleaner**: Intelligent cleanup of system caches (`%TEMP%`, `Windows\Temp`, `Prefetch`), web browsers (Chrome, Edge), desktop apps (Spotify, Discord, Roblox, Steam), and package managers (`pip`, `npm`, `nuget`).
+- 🔍 **Registry Scanner (Orphan Keys)**: Identifies and removes uninstalled program registry leftover keys safely.
+- ❤️ **Disk Health Monitor**: Real-time SMART status monitoring for SSD/HDD, volume health integrity, and recent disk error log inspection.
 
 ---
 
-## 🎨 Paleta de Cores Marsala
+## 🎨 Marsala Color Palette
 
-A interface utiliza uma paleta visual harmoniosa e exclusiva baseada no tom **Marsala**:
+The interface features a harmonious, high-contrast visual design centered around the **Marsala** color scheme:
 
-| Tom | Hexadecimal | Uso na Aplicação |
+| Color | Hex Code | Usage |
 |---|---|---|
-| **Marsala Principal** | `#955251` | Títulos, bordas de painéis e barras de progresso |
-| **Marsala Claro** | `#B87373` | Bordas de tabelas e linhas separadoras |
-| **Marsala Escuro** | `#6B3A3A` | Subtítulos e destaques |
-| **Ouro** | `#D4A574` | Cabeçalhos de tabelas e seleção ativa no menu |
-| **Creme / Branco Quente** | `#F5E6D3` | Textos e rótulos do sistema |
+| **Marsala Core** | `#955251` | Headers, panel borders, and primary progress bars |
+| **Light Marsala** | `#B87373` | Table borders and section separators |
+| **Dark Marsala** | `#6B3A3A` | Subtitles and highlighted backgrounds |
+| **Gold** | `#D4A574` | Table headers and active menu selections |
+| **Cream / Warm White** | `#F5E6D3` | Labels, values, and primary body text |
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Built With
 
-- **[Questionary](https://github.com/tmbo/questionary)** — Menus navegáveis por setas (`↑` `↓`), checkboxes para seleção múltipla e diálogos de confirmação.
-- **[Rich](https://github.com/Textualize/rich)** — Renderização de tabelas ricas, painéis informativos e barras de progresso.
-- **[PyFiglet](https://github.com/pwaller/pyfiglet)** — Banners em arte ASCII para o cabeçalho.
-- **[Colorama](https://github.com/tartley/colorama)** — Suporte de cores ANSI no terminal Windows.
-- **[PyInstaller](https://pyinstaller.org/)** — Compilação em executável único `.exe` standalone.
+- **[Questionary](https://github.com/tmbo/questionary)** — Arrow-key (`↑` `↓`) interactive menus, multi-select checkboxes, and confirmation prompts.
+- **[Rich](https://github.com/Textualize/rich)** — Rich text formatting, styled data tables, progress bars, and callout panels.
+- **[PyFiglet](https://github.com/pwaller/pyfiglet)** — ASCII art header banners.
+- **[Colorama](https://github.com/tartley/colorama)** — Cross-platform ANSI color rendering in Windows terminal.
+- **[PyInstaller](https://pyinstaller.org/)** — Standalone `.exe` compilation (no Python environment needed).
 
 ---
 
-## 🚀 Como Usar
+## 🚀 Usage Instructions
 
-### Opção 1: Executável Standalone (`.exe`)
-Baixe a versão mais recente na aba de **[Releases](https://github.com/yan-fab/syscleaner/releases)**. Não requer instalação nem Python no computador.
+### Option 1: Standalone Executable (`.exe`)
+Download the latest pre-compiled binary from **[Releases](https://github.com/yan-fab/syscleaner/releases)**. Simply double-click `SysCleaner.exe` to run. No installation or Python setup required.
 
-### Opção 2: Executando via Código Fonte
+### Option 2: Running from Source Code
 
-1. Clone o repositório:
+1. Clone the repository:
    ```bash
    git clone https://github.com/yan-fab/syscleaner.git
    cd syscleaner
    ```
 
-2. Instale as dependências:
+2. Install requirements:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Execute a aplicação:
+3. Launch the TUI:
    ```bash
    python app.py
    ```
-   *Ou clique duas vezes no arquivo `run.bat`.*
+   *Or double-click `run.bat`.*
 
 ---
 
-## 🏗️ Como Compilar o `.exe`
+## 🏗️ Building the Executable
 
-Para gerar um novo executável compilado via PyInstaller:
+To compile a new standalone executable using PyInstaller:
 
 ```bash
 build.bat
 ```
-O executável compilado será gerado em `dist/SysCleaner.exe`.
+The output binary will be created in `dist/SysCleaner.exe`.
 
 ---
 
-## 📝 Licença
+## 📝 License
 
-Este projeto está sob a licença [MIT](LICENSE).
+Distributed under the [MIT License](LICENSE).
